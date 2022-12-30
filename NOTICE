@@ -1,0 +1,44 @@
+NOTICE — Third-party project, archived copy
+============================================
+
+This repository is an ARCHIVED COPY of the third-party open-source project
+"rpitx", a general-purpose radio-frequency transmitter for the Raspberry Pi.
+
+It is NOT an original work of this account. It is preserved here as a personal
+reference/archive snapshot of the upstream project.
+
+Upstream project
+----------------
+  rpitx — https://github.com/F5OEO/rpitx
+  Original author: Évariste Courjaud (F5OEO) <evaristec@gmail.com>
+
+Additional contributors (see the upstream repository's full history for the
+complete and authoritative record):
+  Brandon Skari, clemibunge, András Retzler (ha7ilm), Cuddly Cheetah,
+  psa-jforestier, mamborambo, RenaudG, pyrog, Pedro (LU7DID),
+  Jean-Michel Friedt, Tom Swartz, and others.
+
+All rights of the original authors are reserved. Copyright remains with the
+respective upstream authors.
+
+License
+-------
+rpitx is distributed under the GNU General Public License, Version 3 (GPLv3).
+The full license text is preserved in the accompanying LICENCE file. Your use of
+this code is governed by that license and by the upstream project's terms.
+
+Attribution & authorship
+-------------------------
+The commit history in THIS repository has been condensed into a small set of
+neutral archival snapshots for storage. It does not represent original authorship
+of the rpitx source code. For the complete, authoritative commit history and full
+list of contributors, always refer to the upstream repository:
+
+  https://github.com/F5OEO/rpitx
+
+Legal / safety note (from the upstream project)
+-----------------------------------------------
+rpitx is software made for education on RF systems. It has not been tested for
+compliance with regulations governing the transmission of radio signals. You are
+solely responsible for using your Raspberry Pi and any transmitting hardware
+legally and within your local regulations.

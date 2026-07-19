@@ -1,3 +1,19 @@
+> ## 📦 Archived copy of a third-party project
+>
+> **This repository is an archived copy of the open-source project [`rpitx`](https://github.com/F5OEO/rpitx) by Évariste Courjaud (F5OEO). It is not an original work of this account.**
+>
+> It is kept here purely as a personal reference/archive snapshot. All credit for the
+> design and code belongs to the upstream authors. For the authoritative source, the
+> full commit history, the complete contributor list, and the latest version, please
+> use the upstream repository:
+>
+> **➡️ https://github.com/F5OEO/rpitx**
+>
+> See [`NOTICE`](/NOTICE) for full attribution and [`LICENCE`](/LICENCE) for the GPLv3 license.
+> The original project documentation is preserved unchanged below.
+
+---
+
 ![rpitx banner](/doc/rpitxlogo.png)
 # About rpitx
 **rpitx** is a general radio frequency transmitter for Raspberry Pi which doesn't require any other hardware unless filter to avoid intererence. It can handle frequencies from 5 KHz up to 1500 MHz.
